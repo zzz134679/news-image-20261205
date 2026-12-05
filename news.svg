@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#fdfbf3"/>
+  <!-- Masthead -->
+  <text x="512" y="72" text-anchor="middle" font-family="Noto Serif" font-size="56" font-weight="700" fill="#141414" letter-spacing="2">THE WORLD IN ONE DAY</text>
+  <text x="512" y="110" text-anchor="middle" font-family="Noto Sans" font-size="21" font-weight="700" fill="#b3261e" letter-spacing="4">SATURDAY, 5 DECEMBER 2026</text>
+  <text x="512" y="136" text-anchor="middle" font-family="Noto Serif" font-size="17" font-style="italic" fill="#444444">The day&#8217;s most consequential stories, from six continents</text>
+  <line x1="30" y1="152" x2="994" y2="152" stroke="#141414" stroke-width="3"/>
+
+  <!-- Hero: Bitcoin -->
+  <svg x="30" y="168" width="430" height="218" viewBox="0 0 430 218">
+    <rect width="430" height="218" fill="#101828"/>
+    <g stroke="#2a3a52" stroke-width="1">
+      <line x1="0" y1="54" x2="430" y2="54"/><line x1="0" y1="109" x2="430" y2="109"/><line x1="0" y1="164" x2="430" y2="164"/>
+      <line x1="107" y1="0" x2="107" y2="218"/><line x1="215" y1="0" x2="215" y2="218"/><line x1="322" y1="0" x2="322" y2="218"/>
+    </g>
+    <line x1="0" y1="150" x2="430" y2="150" stroke="#f4c542" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="12" y="142" font-family="Noto Sans" font-size="14" font-weight="700" fill="#f4c542">$50,000</text>
+    <polyline points="18,28 105,52 185,46 258,104 322,138 405,196" fill="none" stroke="#e5484d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <polygon points="405,196 388,188 396,206" fill="#e5484d"/>
+    <circle cx="368" cy="42" r="26" fill="#f4c542"/>
+    <text x="368" y="52" text-anchor="middle" font-family="Noto Sans" font-size="26" font-weight="700" fill="#7a5b00">&#8383;</text>
+    <circle cx="18" cy="28" r="5" fill="#e5484d"/><circle cx="105" cy="52" r="5" fill="#e5484d"/><circle cx="185" cy="46" r="5" fill="#e5484d"/><circle cx="258" cy="104" r="5" fill="#e5484d"/><circle cx="322" cy="138" r="5" fill="#e5484d"/>
+  </svg>
+  <text x="478" y="192" font-family="Noto Sans" font-size="15" font-weight="700" fill="#b3261e" letter-spacing="3">CRYPTOCURRENCY &#183; MARKETS</text>
+  <text x="478" y="238" font-family="Noto Serif" font-size="40" font-weight="700" fill="#141414">Bitcoin crashes</text>
+  <text x="478" y="282" font-family="Noto Serif" font-size="40" font-weight="700" fill="#141414">below $50,000</text>
+  <text x="478" y="316" font-family="Noto Serif" font-size="19" fill="#222222">Bitcoin falls under $50,000 for the</text>
+  <text x="478" y="341" font-family="Noto Serif" font-size="19" fill="#222222">first time in two years as fears over</text>
+  <text x="478" y="366" font-family="Noto Serif" font-size="19" fill="#222222">encryption security spread; crypto</text>
+  <text x="478" y="391" font-family="Noto Serif" font-size="19" fill="#222222">fear hits a record low.</text>
+  <line x1="30" y1="404" x2="994" y2="404" stroke="#999999" stroke-width="1"/>
+
+  <!-- Row 1 -->
+  <!-- Iran -->
+  <text x="30" y="434" font-family="Noto Sans" font-size="14" font-weight="700" fill="#b3261e" letter-spacing="2">IRAN &#183; MIDDLE EAST</text>
+  <svg x="30" y="448" width="118" height="92" viewBox="0 0 118 92"><rect width="118" height="92" fill="#dcebf5"/><g fill="#ffffff"><ellipse cx="52" cy="42" rx="26" ry="14"/><path d="M70 40 Q92 22 104 30 Q92 40 74 48 Z"/><circle cx="80" cy="34" r="7"/><polygon points="87,32 96,35 87,38" fill="#f4a259"/></g><g stroke="#2c5f2c" stroke-width="3" fill="none"><path d="M20 78 Q50 66 84 76"/></g><g fill="#5d8a4a"><ellipse cx="30" cy="72" rx="8" ry="4" transform="rotate(-30 30 72)"/><ellipse cx="48" cy="68" rx="8" ry="4" transform="rotate(-20 48 68)"/><ellipse cx="66" cy="70" rx="8" ry="4" transform="rotate(-30 66 70)"/></g></svg>
+  <text x="160" y="478" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">Iran offers talks</text>
+  <text x="160" y="504" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">to the U.S.</text>
+  <text x="160" y="530" font-family="Noto Serif" font-size="15" fill="#222222">Iran&#8217;s president says Tehran is</text>
+  <text x="160" y="551" font-family="Noto Serif" font-size="15" fill="#222222">ready for dialogue with the U.S.,</text>
+  <text x="160" y="572" font-family="Noto Serif" font-size="15" fill="#222222">days after tanker attacks in the</text>
+  <text x="160" y="593" font-family="Noto Serif" font-size="15" fill="#222222">Strait of Hormuz rattled markets.</text>
+  <!-- Bolton -->
+  <text x="522" y="434" font-family="Noto Sans" font-size="14" font-weight="700" fill="#b3261e" letter-spacing="2">UNITED STATES &#183; POLITICS</text>
+  <svg x="522" y="448" width="118" height="92" viewBox="0 0 118 92"><rect width="118" height="92" fill="#e8e2d8"/><polygon points="59,10 104,34 14,34" fill="#5b5b5b"/><rect x="14" y="34" width="90" height="6" fill="#3c3c3c"/><g fill="#5b5b5b"><rect x="20" y="40" width="10" height="34"/><rect x="40" y="40" width="10" height="34"/><rect x="68" y="40" width="10" height="34"/><rect x="88" y="40" width="10" height="34"/></g><rect x="14" y="74" width="90" height="6" fill="#3c3c3c"/><rect x="8" y="80" width="102" height="6" fill="#3c3c3c"/><g fill="#8a6d3b"><rect x="76" y="52" width="30" height="12" rx="3" transform="rotate(35 76 52)"/><rect x="58" y="62" width="26" height="7" rx="3" transform="rotate(35 58 62)"/></g></svg>
+  <text x="652" y="478" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">Bolton jailed for</text>
+  <text x="652" y="504" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">six months</text>
+  <text x="652" y="530" font-family="Noto Serif" font-size="15" fill="#222222">Former Trump adviser John Bolton</text>
+  <text x="652" y="551" font-family="Noto Serif" font-size="15" fill="#222222">is sentenced to six months in</text>
+  <text x="652" y="572" font-family="Noto Serif" font-size="15" fill="#222222">prison for mishandling classified</text>
+  <text x="652" y="593" font-family="Noto Serif" font-size="15" fill="#222222">material, the BBC reports.</text>
+  <line x1="30" y1="608" x2="994" y2="608" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="507" y1="418" x2="507" y2="608" stroke="#bbbbbb" stroke-width="1"/>
+
+  <!-- Row 2 -->
+  <!-- Sarov -->
+  <text x="30" y="638" font-family="Noto Sans" font-size="14" font-weight="700" fill="#b3261e" letter-spacing="2">RUSSIA &#183; NUCLEAR</text>
+  <svg x="30" y="652" width="118" height="92" viewBox="0 0 118 92"><rect width="118" height="92" fill="#2b2b2b"/><g fill="#e8862e"><polygon points="59,8 68,34 92,26 74,44 92,58 66,56 59,82 52,56 26,58 44,44 26,26 50,34"/></g><g fill="#f4c542"><polygon points="59,24 64,40 80,36 68,48 74,62 59,54 44,62 50,48 38,36 54,40"/></g><circle cx="59" cy="46" r="7" fill="#fdfbf3"/><g fill="#8a8a8a"><circle cx="22" cy="80" r="8"/><circle cx="40" cy="84" r="6"/><circle cx="96" cy="80" r="8"/></g></svg>
+  <text x="160" y="682" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">Five die in blast</text>
+  <text x="160" y="708" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">at nuclear site</text>
+  <text x="160" y="734" font-family="Noto Serif" font-size="15" fill="#222222">Five people are killed in a fire</text>
+  <text x="160" y="755" font-family="Noto Serif" font-size="15" fill="#222222">at Russia&#8217;s Sarov nuclear weapons</text>
+  <text x="160" y="776" font-family="Noto Serif" font-size="15" fill="#222222">research centre, officials say,</text>
+  <text x="160" y="797" font-family="Noto Serif" font-size="15" fill="#222222">raising safety questions.</text>
+  <!-- King Charles AI -->
+  <text x="522" y="638" font-family="Noto Sans" font-size="14" font-weight="700" fill="#b3261e" letter-spacing="2">ARTIFICIAL INTELLIGENCE &#183; BRITAIN</text>
+  <svg x="522" y="652" width="118" height="92" viewBox="0 0 118 92"><rect width="118" height="92" fill="#ece7f5"/><g fill="#f4c542" stroke="#b8860b" stroke-width="1"><polygon points="30,62 30,34 42,50 52,26 62,48 72,30 82,50 94,34 94,62"/><rect x="28" y="62" width="68" height="8"/></g><g fill="#b3261e"><circle cx="30" cy="32" r="3"/><circle cx="52" cy="24" r="3"/><circle cx="72" cy="28" r="3"/><circle cx="94" cy="32" r="3"/></g><g stroke="#2e2a4f" stroke-width="2" fill="none"><path d="M20 82 h24 l8 -6 h14 l8 6 h24"/></g><g fill="#2e2a4f"><circle cx="20" cy="82" r="3"/><circle cx="52" cy="76" r="3"/><circle cx="98" cy="82" r="3"/></g></svg>
+  <text x="652" y="682" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">King sets out AI</text>
+  <text x="652" y="708" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">safety principles</text>
+  <text x="652" y="734" font-family="Noto Serif" font-size="15" fill="#222222">King Charles III joins tech leaders</text>
+  <text x="652" y="755" font-family="Noto Serif" font-size="15" fill="#222222">to unveil principles on the</text>
+  <text x="652" y="776" font-family="Noto Serif" font-size="15" fill="#222222">existential risks of AI, as Trump</text>
+  <text x="652" y="797" font-family="Noto Serif" font-size="15" fill="#222222">says the U.S. leads the AI race.</text>
+  <line x1="30" y1="812" x2="994" y2="812" stroke="#bbbbbb" stroke-width="1"/>
+  <line x1="507" y1="622" x2="507" y2="812" stroke="#bbbbbb" stroke-width="1"/>
+
+  <!-- Row 3 -->
+  <!-- Gaza rain -->
+  <text x="30" y="842" font-family="Noto Sans" font-size="14" font-weight="700" fill="#b3261e" letter-spacing="2">GAZA &#183; MIDDLE EAST</text>
+  <svg x="30" y="856" width="118" height="92" viewBox="0 0 118 92"><rect width="118" height="92" fill="#dfeef7"/><g fill="#5b7a99"><circle cx="38" cy="26" r="14"/><circle cx="58" cy="20" r="17"/><circle cx="80" cy="27" r="13"/><rect x="26" y="26" width="66" height="12"/></g><g stroke="#3d7ea6" stroke-width="3"><line x1="34" y1="46" x2="28" y2="60"/><line x1="52" y1="46" x2="46" y2="60"/><line x1="70" y1="46" x2="64" y2="60"/><line x1="88" y1="46" x2="82" y2="60"/></g><g fill="#c9a86a"><polygon points="18,92 38,64 58,92"/><polygon points="60,92 82,60 104,92"/></g><path d="M10 92 h98" stroke="#3d7ea6" stroke-width="3"/></svg>
+  <text x="160" y="886" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">Rains flood</text>
+  <text x="160" y="912" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">Gaza camps</text>
+  <text x="160" y="938" font-family="Noto Serif" font-size="15" fill="#222222">Torrential winter rains flood</text>
+  <text x="160" y="959" font-family="Noto Serif" font-size="15" fill="#222222">displacement camps in Gaza,</text>
+  <text x="160" y="980" font-family="Noto Serif" font-size="15" fill="#222222">worsening life for families there.</text>
+  <!-- Papua -->
+  <text x="522" y="842" font-family="Noto Sans" font-size="14" font-weight="700" fill="#b3261e" letter-spacing="2">PAPUA &#183; INDONESIA</text>
+  <svg x="522" y="856" width="118" height="92" viewBox="0 0 118 92"><rect width="118" height="92" fill="#e8f0e4"/><path d="M14 66 Q30 44 52 50 Q74 40 96 52 Q108 60 100 74 Q70 88 40 80 Q20 78 14 66 Z" fill="#5d8a4a"/><g><rect x="34" y="18" width="5" height="16" fill="#fdfbf3"/><path d="M36 18 q-5 -8 0 -12 q5 4 0 12" fill="#e8862e"/><rect x="56" y="14" width="5" height="20" fill="#fdfbf3"/><path d="M58 14 q-5 -8 0 -12 q5 4 0 12" fill="#e8862e"/><rect x="78" y="18" width="5" height="16" fill="#fdfbf3"/><path d="M80 18 q-5 -8 0 -12 q5 4 0 12" fill="#e8862e"/></g></svg>
+  <text x="652" y="886" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">Papua unrest toll</text>
+  <text x="652" y="912" font-family="Noto Serif" font-size="22" font-weight="700" fill="#141414">reaches 62</text>
+  <text x="652" y="938" font-family="Noto Serif" font-size="15" fill="#222222">The death toll in Papua unrest</text>
+  <text x="652" y="959" font-family="Noto Serif" font-size="15" fill="#222222">rises to 62 after the independence</text>
+  <text x="652" y="980" font-family="Noto Serif" font-size="15" fill="#222222">anniversary, as protests spread.</text>
+
+  <!-- Footer -->
+  <line x1="30" y1="996" x2="994" y2="996" stroke="#141414" stroke-width="3"/>
+  <text x="30" y="1014" font-family="Noto Sans" font-size="13" fill="#222222"><tspan font-weight="700" fill="#b3261e">ALSO: </tspan> Kim ends China visit &#183; India hikes rate to 6% &#183; Tesla FSD launches in China &#183; Chess: Gukesh&#8211;Sindarov draw &#8212; Sources: BBC, Al Jazeera, WSJ</text>
+</svg>
